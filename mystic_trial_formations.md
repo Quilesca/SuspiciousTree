@@ -1,6 +1,5 @@
 # Mystic Trial Formations
 
-
 ✨Mystic Trial Troop Formations✨
 🔥. Coliseum: [50-10-40]
 🔥. Forest of life: [50-15-35]
